@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — DeskDrawer by E_The_Real</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --card: #1a2332;
+      --text: #e7ecf3;
+      --muted: #8b9bb4;
+      --accent: #3d8bfd;
+      --border: #2a3548;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 15px/1.55 "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+    h1 { font-size: 1.45rem; margin: 0 0 0.35rem; }
+    h2 {
+      font-size: 1.05rem;
+      margin: 1.5rem 0 0.5rem;
+      color: #c5d4f0;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    a { color: #9ec1ff; }
+    ul { padding-left: 1.25rem; }
+    li { margin: 0.35rem 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+      margin: 1rem 0;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    code {
+      font-family: Consolas, ui-monospace, monospace;
+      font-size: 0.88em;
+      background: #0c1018;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="badge">DeskDrawer by E_The_Real</p>
+    <h1>Privacy Policy</h1>
+    <p class="muted">
+      Effective date: August 12, 2026 · Applies to the Chrome extension
+      <strong>DeskDrawer by E_The_Real</strong> (all versions unless noted).
+    </p>
+
+    <div class="card">
+      <strong>Summary in plain language</strong>
+      <ul>
+        <li>DeskDrawer works mostly <strong>on your device</strong>.</li>
+        <li>We do <strong>not</strong> sell your data, run ads networks, or track you across the web for advertising.</li>
+        <li>Settings, zap rules, video job state, and Amazon price notes you create stay in
+          <strong>Chrome extension storage on your computer</strong>.</li>
+        <li>The only optional network call for a feature is
+          <strong>SponsorBlock</strong> (when you turn that option on).</li>
+      </ul>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>
+      DeskDrawer is developed by <strong>E_The_Real</strong> as a personal / small-project browser toolbox.
+      Contact for privacy questions: use the support / donation page linked from the extension listing,
+      or the developer email shown on the Chrome Web Store listing.
+    </p>
+
+    <h2>2. What data the extension handles</h2>
+    <p>Depending on which tools you use, DeskDrawer may process:</p>
+    <ul>
+      <li>
+        <strong>Extension settings</strong> — UI preferences, video save options, YouTube helper toggles,
+        filename templates, custom folder display name (not the raw folder path secrets).
+      </li>
+      <li>
+        <strong>Per-site cleanup rules</strong> — CSS selectors / flags you chose when using Pick &amp; Zap,
+        soft overlay dim, unlock scroll, unlock copy/paste on a host.
+      </li>
+      <li>
+        <strong>Page content (temporary, on-device)</strong> — when you click a tool, scripts may read the
+        active tab’s DOM (for example: find overlays, list <code>&lt;video&gt;</code> elements, read visible
+        Amazon product title/price/ASIN, build an HTML snapshot you asked to save).
+      </li>
+      <li>
+        <strong>Recorded or downloaded media you requested</strong> — saved via Chrome Downloads and/or a
+        folder you chose (File System Access). Files stay under your control on disk.
+      </li>
+      <li>
+        <strong>Amazon local notes</strong> — price history / watch targets you set for products you opened;
+        stored only in extension storage on your device.
+      </li>
+      <li>
+        <strong>Job / notification state</strong> — e.g. “recording finished” status for the control room and
+        optional desktop notifications.
+      </li>
+      <li>
+        <strong>Keyboard shortcut configuration</strong> — managed by Chrome; DeskDrawer only reads assigned keys to display them.
+      </li>
+    </ul>
+    <p>
+      DeskDrawer does <strong>not</strong> require you to create an account. It does
+      <strong>not</strong> intentionally collect names, emails, passwords, payment cards, or precise location.
+    </p>
+
+    <h2>3. What is sent over the network</h2>
+    <ul>
+      <li>
+        <strong>By default, almost nothing.</strong> Core zap / unlock / record features do not upload your
+        browsing history or page contents to our servers (there is no DeskDrawer cloud backend for this extension).
+      </li>
+      <li>
+        <strong>SponsorBlock (optional):</strong> If you enable the YouTube SponsorBlock helper, the extension
+        may request segment data from <code>sponsor.ajay.app</code> for the video you are watching
+        (community-run service). Disable the option to stop those requests.
+      </li>
+      <li>
+        <strong>Links you open:</strong> Keepa, CamelCamelCamel, PayPal donate, or other buttons open sites
+        you choose in a normal browser tab. Those sites have their own privacy policies.
+      </li>
+      <li>
+        <strong>Direct video/file URLs:</strong> If you start a download of a media URL already present on a page,
+        Chrome fetches that URL from the site that hosts it—not through a DeskDrawer proxy.
+      </li>
+      <li>
+        <strong>Google Docs mobilebasic assist:</strong> “Unlock copy/paste” may navigate a Google Doc you already
+        have open to the document’s <code>/mobilebasic</code> view on <code>docs.google.com</code> so text is easier
+        to select. That navigation stays between your browser and Google; DeskDrawer does not receive the document content on a server.
+      </li>
+    </ul>
+
+    <h2>4. How data is stored</h2>
+    <ul>
+      <li><code>chrome.storage</code> (local / sync as configured by Chrome for the extension) for settings and notes.</li>
+      <li>Optional IndexedDB handle for a user-selected save folder (File System Access).</li>
+      <li>Files you save appear in your Downloads folder or the custom folder you picked.</li>
+    </ul>
+    <p>
+      Uninstalling the extension removes extension storage. Files already saved to disk remain until you delete them.
+    </p>
+
+    <h2>5. Permissions (why they exist)</h2>
+    <ul>
+      <li><strong>storage</strong> — remember your settings and local notes.</li>
+      <li><strong>activeTab / scripting</strong> — run tools on the tab you are using when you invoke DeskDrawer.</li>
+      <li><strong>tabs</strong> — find/focus the right tab, open helper links you click.</li>
+      <li><strong>downloads / offscreen</strong> — save media you requested; write to a chosen folder when needed.</li>
+      <li><strong>notifications</strong> — optional “recording done” / price-target notices.</li>
+      <li><strong>contextMenus</strong> — right-click shortcuts to the same tools.</li>
+      <li><strong>Host access (YouTube / Amazon / optional all sites)</strong> — only for features on those pages or when you grant broader access for remembered cleanup rules.</li>
+    </ul>
+
+    <h2>6. Children</h2>
+    <p>
+      DeskDrawer may be used with parental guidance (kid-friendly tips in the UI). It is not directed at children
+      under 13 as a service that collects personal information. Parents should supervise downloads and web use.
+    </p>
+
+    <h2>7. Third parties</h2>
+    <p>
+      We do not sell or rent personal information. Optional third-party services you may touch by using a feature
+      or clicking a link include SponsorBlock, Amazon (pages you visit), YouTube (pages you visit), Keepa,
+      CamelCamelCamel, and PayPal (donations). Their policies apply to their services.
+    </p>
+
+    <h2>8. Chrome Web Store User Data Policy</h2>
+    <p>
+      Use of information received by DeskDrawer is limited to providing or improving the extension’s
+      disclosed single purpose (local page cleanup tools and saving/noting media or product info the user
+      is already viewing). Practices are intended to comply with the
+      <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq" rel="noopener noreferrer" target="_blank">Chrome Web Store User Data Policy</a>,
+      including Limited Use requirements. DeskDrawer does not use user data for personalized advertising.
+    </p>
+
+    <h2>9. Your choices</h2>
+    <ul>
+      <li>Turn off YouTube helpers / SponsorBlock in Settings.</li>
+      <li>Clear site rules from the popup rules list.</li>
+      <li>Revoke optional “all sites” host access in Chrome’s extension details.</li>
+      <li>Uninstall the extension to remove its stored preferences.</li>
+      <li>Delete saved files from your computer’s folders.</li>
+    </ul>
+
+    <h2>10. Changes</h2>
+    <p>
+      We may update this policy when features change. The effective date at the top will be revised.
+      Continued use after an update means you accept the revised policy for that version of the extension.
+    </p>
+
+    <h2>11. Contact</h2>
+    <p>
+      Privacy questions: contact the publisher via the Chrome Web Store support / email field for
+      <strong>DeskDrawer by E_The_Real</strong>, or the project’s published support channel.
+    </p>
+
+    <p class="muted" style="margin-top:2rem">
+      This page is bundled with the extension for your convenience. For Chrome Web Store review, a copy of this
+      policy should also be published at a public <strong>https://</strong> URL listed in the Developer Dashboard.
+    </p>
+  </div>
+</body>
+</html>
