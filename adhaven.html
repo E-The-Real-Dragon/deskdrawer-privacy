@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy — AdHaven by E_The_Real</title>
+  <style>
+    :root { color-scheme: dark; --bg:#10161a; --card:#182226; --text:#eef6f4; --muted:#93a8a6; --border:#2a3b40; }
+    body { margin:0; font:15px/1.55 "Segoe UI", system-ui, sans-serif; background:var(--bg); color:var(--text); }
+    .wrap { max-width:720px; margin:0 auto; padding:1.5rem 1.25rem 3rem; }
+    h1 { font-size:1.4rem; }
+    h2 { font-size:1.05rem; margin-top:1.4rem; }
+    .muted { color:var(--muted); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1rem; }
+    a { color:#9ee0d2; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="muted">AdHaven by E_The_Real</p>
+    <h1>Privacy policy</h1>
+    <p class="muted">Effective August 16, 2026. Applies to the Chrome extension AdHaven by E_The_Real.</p>
+    <div class="card">
+      <strong>Plain summary</strong>
+      <ul>
+        <li>AdHaven works on your device. There is no AdHaven cloud and no telemetry sent to the developer.</li>
+        <li>Settings and site/tab allowlists stay in Chrome storage on this computer.</li>
+        <li>Videos you save stay in Downloads or a folder you pick.</li>
+        <li>If you turn on EasyList, AdHaven downloads the public filter file from easylist.to. That request does not include your browsing history.</li>
+      </ul>
+    </div>
+    <h2>1. Who we are</h2>
+    <p>AdHaven is developed by <strong>E_The_Real</strong>. Contact: the Chrome Web Store support / email field for this item, or the donation page linked from the extension.</p>
+    <h2>2. What data the extension handles</h2>
+    <ul>
+      <li><strong>Settings</strong> — on/off toggles, save-folder display name, filename preferences. Stored in chrome.storage on your computer.</li>
+      <li><strong>Allowlists</strong> — sites or YouTube tabs you chose to let ads through.</li>
+      <li><strong>Page content (temporary, on-device)</strong> — to hide leftover ad boxes, unlock scroll/copy, list <code><video></code> elements, or record playback you started.</li>
+      <li><strong>Saved media you requested</strong> — written via Chrome Downloads or a folder you selected. Files stay under your control.</li>
+    </ul>
+    <p>AdHaven does not require an account. It does not collect names, emails, passwords, or payment cards.</p>
+    <h2>3. What is sent over the network</h2>
+    <ul>
+      <li><strong>By default, almost nothing</strong> is sent to the developer. There is no AdHaven analytics backend.</li>
+      <li><strong>EasyList (optional):</strong> GET https://easylist.to/easylist/easylist.txt about once a day if subscribe is on. The list host sees an IP and a file request, not which sites you visit.</li>
+      <li><strong>Pages you visit:</strong> blocking happens inside Chrome. We do not report your visits to the developer.</li>
+      <li><strong>Video URLs:</strong> if you save a file URL already on a page, Chrome fetches it from that site, not through an AdHaven proxy.</li>
+      <li><strong>Donate / PayPal:</strong> only if you open the donate page and pay there.</li>
+    </ul>
+    <h2>4. What we do not do</h2>
+    <ul>
+      <li>No accounts, no usage analytics, no crash pings sold to third parties.</li>
+      <li>No selling data. No AdHaven ads. No Acceptable Ads program.</li>
+      <li>No Amazon tools. No “save page as document” vault.</li>
+    </ul>
+    <h2>5. Permissions (why they exist)</h2>
+    <ul>
+      <li><strong>storage / unlimitedStorage</strong> — remember settings and compiled EasyList hide rules on this device.</li>
+      <li><strong>alarms</strong> — refresh EasyList about once a day when subscribed.</li>
+      <li><strong>activeTab / scripting</strong> — run unlock or video tools on the tab you chose.</li>
+      <li><strong>tabs</strong> — find the active tab, focus a recording tab, open donate/privacy.</li>
+      <li><strong>downloads / offscreen</strong> — save videos you requested into Downloads\AdHaven or a folder you picked.</li>
+      <li><strong>declarativeNetRequest + host access</strong> — block known ad requests and apply EasyList / YouTube rules.</li>
+    </ul>
+    <h2>6. Your choices</h2>
+    <ul>
+      <li>Turn EasyList or YouTube blocking off in the popup.</li>
+      <li>Allowlist a site or a YouTube tab.</li>
+      <li>Revoke “all sites” access in Chrome’s extension details.</li>
+      <li>Uninstall to remove stored preferences. Files already on disk stay until you delete them.</li>
+    </ul>
+    <h2>7. Chrome Web Store User Data Policy</h2>
+    <p>Use of information is limited to providing the disclosed purpose: blocking ads and saving or recording media the user is already viewing. AdHaven does not use user data for personalized advertising. See the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq" target="_blank" rel="noopener noreferrer">Chrome Web Store User Data Policy</a>.</p>
+    <p class="muted">Also: <a href="./donate.html">Support all E_The_Real extensions</a> · <a href="./">DeskDrawer privacy</a></p>
+  </div>
+</body>
+</html>
